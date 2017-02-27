@@ -5,7 +5,7 @@ As noted [here][Pmod OLED - Digilent blog], there are three specific SPI command
 |Command|Normal|Inverted|
 |---|---|---|
 |Segment Re-map|`0xA0`|`0xA1`|
-|COM Output Scan Direction|`0xC0`|`0xC1`|
+|COM Output Scan Direction|`0xC0`|`0xC8`|
 |COM Pins Hardware Configuration|`0x00`|`0x20`|
 
 # Displaying text
