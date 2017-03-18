@@ -9,9 +9,7 @@ The Vivado toolchain with VCS can be very cumbersome and while Xilinx has [recom
 
 |Directory name|Description|File types|Notes|
 |---|---|---|---|
-|`coefficients`|Coefficient files for IP cores|`.coe`||
 |`constraints`|Constraint files|`.xdc`||
-|`ip`|IP cores|`.xci`|Only the `.xci` files are versioned|
 |`rtl`|RTL sources|`.vhd`||
 |**`vivado`**|**Vivado project**|`.tcl`|Only the `.tcl` scripts used to build the project from VCS are versioned|
 
