@@ -1,7 +1,7 @@
 **Development board**
   - Manufacturer: [Avnet][Avnet main page]
   - Part number: `AES-Z7EV-7Z020-G` (commercial from Avnet), `ZEDBOARD` (academic from Digilent)
-  - [Product page] [ZedBoard product page]
+  - [Product page][ZedBoard product page]
   - [Hardware user guide][ZedBoard hardware user guide]
   - Miscellaneous
     * [Master XDC][ZedBoard master XDC]
